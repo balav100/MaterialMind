@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MaterialMind">
+  <rect width="64" height="64" rx="10" fill="#274de8"/>
+  <path fill="#f6f7ff" d="M32 10 51 21v22L32 54 13 43V21zm0 6.5L19 24v15l13 7.5L45 39V24z"/>
+  <path stroke="#bbf569" stroke-width="4" stroke-linejoin="round" fill="none" d="m13 22 19 11 19-11M32 33v19"/>
+</svg>

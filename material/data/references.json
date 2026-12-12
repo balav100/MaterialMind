@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Concrete Compressive Strength",
+    "source": "UCI Machine Learning Repository",
+    "url": "https://doi.org/10.24432/C5PK67",
+    "note": "Measured compressive strength in MPa is modeled with cement, blast furnace slag, fly ash, water, superplasticizer, coarse aggregate, fine aggregate, and age. Ingredient quantities are kg per cubic meter and age is in days.",
+    "topics": "dataset experimental model baseline age curing strength cement water additive materials"
+  },
+  {
+    "title": "Supplementary Cementitious Materials",
+    "source": "Federal Highway Administration",
+    "url": "https://www.fhwa.dot.gov/pavement/concrete/pubs/hif16001.pdf",
+    "note": "FHWA discusses how fly ash, slag cement and other supplementary cementitious materials affect concrete pavement mixtures, including changes in strength development.",
+    "topics": "water binder ratio mixture proportioning cement slag fly ash aggregate design durability trial batch"
+  },
+  {
+    "title": "Guide for Curing of Portland Cement Concrete Pavements",
+    "source": "Federal Highway Administration",
+    "url": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/pccp/02099/",
+    "note": "Curing controls moisture loss and temperature during hydration. The model uses recorded age alone, so its age curve cannot account for specific field temperature or moisture histories.",
+    "topics": "curing hydration water moisture age maturity temperature compressive strength"
+  },
+  {
+    "title": "Modeling of strength of high-performance concrete using artificial neural networks",
+    "source": "Cement and Concrete Research",
+    "url": "https://doi.org/10.1016/S0008-8846(98)00165-3",
+    "note": "I-Cheng Yeh studied nonlinear relationships between concrete mix ingredients, age and compressive strength. The UCI archive redistributes data from this work.",
+    "topics": "neural network machine learning benchmark composition concrete strength prediction age"
+  }
+]

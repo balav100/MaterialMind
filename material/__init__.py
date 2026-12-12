@@ -1,0 +1,1 @@
+"""MaterialMind concrete mix analysis."""

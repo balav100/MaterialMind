@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.0.2
+ruff==0.15.12
+httpx==0.28.1
+xlrd==2.0.2
